@@ -9,7 +9,9 @@ robin / robbie ,, he/him ,, human non-conforming ,, syshost & fincktroject (i th
 <p align="center">
 industrial music is a special interest of ours. favourite bands at the moment are acumen (and side projects), nine inch nails and einstürzende neubauten. we like razorbliss too but genuinely nobody fucking knows them they only have 15 monthly listeners and a few concert recordings on youtube from 2011 and earlier. GIVE IT ALL TO ME!!!!! i also like other genres i swear its just really hard to think of any
 <p align="center">
-OBLIGATORY WARNING WE ARE SEVERELY MENTALLY ILL (WE HAVE AUTISM ADHD GENERALIZED ANXIETY BIPOLAR DISORDER SCHIZOAFFECTIVE DISORDER HEAVY SUSPECTED BPD AND DPD COMORBID HEAVILY SUSPECTED OCD BUT CANT SAY ANYTHING DUE TO THE SHITTY MENTAL HEALTH SYSTEM OF AUSTRALIA!!!! WE ARE NOT FLEXING ANY OF THIS BULLSHIT WE DONT EVEN WANT TO HAVE IT WE ARE WARNING YOU!!!!! IF YOU BEFRIEND US YOU ARE GETTING YOURSELF INTO THIS I AM SO SORRY)
+OBLIGATORY WARNING WE ARE SEVERELY MENTALLY ILL IF YOU BEFRIEND US YOU ARE GETTING YOURSELF INTO THIS I AM SO SORRY
+<p align="center">
+we dont really have any sense of self so we will begin mirroring literally anyone we're in a conversation with. if you call us annoying you are calling YOURSELF annoying because its YOUR personality we're trying on!!!
 <p align="center">
 beatlemaniacs please refrain from talking to us about the beatles as we were just recently heavily mentally harmed by an ex-"friend" group that almost exclusively consisted of beatlemaniacs and only liked the beatles for the members being "sexy". and also just the beatles fanbase sucks in general
 <p align="center">
