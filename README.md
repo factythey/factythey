@@ -9,7 +9,7 @@ robin / robbie ,, he/him ,, human non-conforming ,, syshost & fincktroject (i th
 <p align="center">
 industrial music is a special interest of ours. favourite bands at the moment are acumen (and side projects), nine inch nails and einstürzende neubauten. we like razorbliss too but genuinely nobody fucking knows them they only have 15 monthly listeners and a few concert recordings on youtube from 2011 and earlier. GIVE IT ALL TO ME!!!!! i also like other genres i swear its just really hard to think of any
 <p align="center">
-OBLIGATORY WARNING WE ARE SEVERELY MENTALLY ILL IF YOU BEFRIEND US YOU ARE GETTING YOURSELF INTO THIS I AM SO SORRY
+OBLIGATORY WARNING WE ARE SEVERELY MENTALLY ILL IF YOU BEFRIEND US YOU ARE GETTING YOURSELF INTO THIS I AM SO SORRY we're actively trying to recover though
 <p align="center">
 we dont really have any sense of self so we will begin mirroring literally anyone we're in a conversation with. if you call us annoying you are calling YOURSELF annoying because its YOUR personality we're trying on!!!
 <p align="center">
